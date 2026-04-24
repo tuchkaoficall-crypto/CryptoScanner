@@ -1,0 +1,9 @@
+build/
+dist/
+__pycache__/
+*.spec
+*.pyc
+config.json
+crypto_scan_*.txt
+crypto_scan_*.json
+error.log
